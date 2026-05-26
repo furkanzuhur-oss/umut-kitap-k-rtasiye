@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 47% 96%;
+    --foreground: 20 12% 15%;
+    --card: 40 33% 98%;
+    --card-foreground: 20 12% 15%;
+    --popover: 40 33% 98%;
+    --popover-foreground: 20 12% 15%;
+    --primary: 30 45% 64%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 30% 88%;
+    --secondary-foreground: 20 12% 15%;
+    --muted: 30 20% 90%;
+    --muted-foreground: 20 8% 38%;
+    --accent: 30 45% 64%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 12 48% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 20% 85%;
+    --input: 30 20% 85%;
+    --ring: 30 45% 64%;
+    --radius: 0.625rem;
+
+    --cream: #FBF6EE;
+    --soft-cream: #FDFBF7;
+    --deep-ink: #2C2420;
+    --warm-grey: #6B6058;
+    --light-warm-grey: #A89E95;
+    --accent-gold: #D4A574;
+    --accent-gold-dark: #B8895A;
+    --accent-gold-light: #E8C9A0;
+    --parchment: #F0E6D3;
+    --forest: #4A6741;
+    --forest-light: #E8F0E6;
+    --terracotta: #C4705A;
+    --terracotta-light: #F5E0DA;
+  }
+
+  body {
+    @apply bg-[var(--cream)] text-[var(--deep-ink)];
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'DM Serif Display', serif;
+  }
+  .font-heading {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
